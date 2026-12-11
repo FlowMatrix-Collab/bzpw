@@ -1750,3 +1750,24 @@ main .cta-band p:last-child { margin-bottom:0; }
  .process-item { gap:6px; padding:16px 0; }
  main .hero-grid { gap:24px; }
 }
+
+/* V5: gemeinsame linke Lesekante, inhaltsgerechte Kontakt- und Bildbereiche */
+main .editorial > :is(p,h2,h3) { max-width: 76ch; }
+main .editorial > p:last-child { margin-bottom:0; }
+main .process-list { max-width: none; }
+main .contact-panel { width:min(calc(100% - 44px),var(--max-width)); margin-inline:auto; }
+.contact-methods { display:grid; margin:1.1rem 0; }
+.contact-methods a { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:16px 0; border-top:1px solid var(--line); text-decoration:none; }
+.contact-methods a:last-child { border-bottom:1px solid var(--line); }
+.contact-methods a:hover span { text-decoration:underline; }
+.contact-methods span { overflow-wrap:anywhere; }
+main .music-layout { grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr); gap:clamp(24px,4vw,56px); align-items:center; }
+main .music-layout > * { align-self:center; }
+main .music-layout .coleon-profile img { max-width:320px; }
+main .portrait-layout { grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr); gap:clamp(24px,4vw,56px); align-items:center; }
+main .portrait-layout > * { align-self:center; }
+main .portrait-layout img { width:100%; max-width:360px; height:auto; }
+main > .section { padding-block:clamp(30px,3.5vw,48px); }
+main .motivation-section { background:var(--surface-green); }
+@media(max-width:900px){main .music-layout,main .portrait-layout {grid-template-columns:minmax(0,1fr);} }
+@media(max-width:480px){ .contact-methods a {align-items:flex-start; flex-direction:column; gap:3px;} }
