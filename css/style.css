@@ -1771,3 +1771,34 @@ main > .section { padding-block:clamp(30px,3.5vw,48px); }
 main .motivation-section { background:var(--surface-green); }
 @media(max-width:900px){main .music-layout,main .portrait-layout {grid-template-columns:minmax(0,1fr);} }
 @media(max-width:480px){ .contact-methods a {align-items:flex-start; flex-direction:column; gap:3px;} }
+
+/* V6 – Lesefluss, visuelle Gewichtung und kompakte Kontaktwege */
+main .editorial > :is(p,h2,h3) { max-width: 90ch; }
+main .editorial > p { width: 100%; }
+main .home-offer { display: grid; gap: 24px; }
+.home-offer > div:first-child { max-width: 90ch; }
+.special-offer { border-top: 1px solid var(--line); padding-top: 20px; }
+.special-offer p { max-width: 90ch; }
+main .review-layout { grid-template-columns: minmax(0,1fr); gap: 18px; }
+main .review-heading { padding: 0; border: 0; background: transparent; }
+main .review-heading .review-score strong { font-size: 2.8rem; }
+main .review-heading p { margin: 8px 0 12px; }
+main .review-quotes { grid-template-columns: repeat(2,minmax(0,1fr)); }
+main .motivation-section { background: white; }
+main .philosophy { border-left: 3px solid var(--green-dark); padding-left: 24px; }
+main .about-pair, main .contact-combined { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(24px,4vw,48px); align-items: start; }
+main .contact-combined .contact-panel { width: 100%; margin: 0; }
+.contact-methods a { flex-wrap: wrap; }
+.contact-whatsapp { margin-top: 8px; }
+.linktree-page main > .page-hero { padding-block: 28px 16px; }
+.linktree-page .page-hero .container { max-width: 620px; text-align: center; }
+.linktree-page .page-hero .lead { margin-inline: auto; }
+.linktree-page .button-row { justify-content: center; }
+.linktree-page .linktree-portrait { width: 92px; height: 92px; object-fit: cover; object-position: center 30%; border-radius: 50%; display: block; margin: 0 auto 16px; }
+.linktree-page .link-list { max-width: 620px; }
+.linktree-page main > .section { padding-block: 20px 32px; }
+.linktree-page .nav { justify-content: center; }
+@media (max-width: 720px) {
+  main .about-pair, main .contact-combined, main .review-quotes { grid-template-columns: minmax(0,1fr); }
+  main .philosophy { border-left: 0; padding-left: 22px; }
+}
