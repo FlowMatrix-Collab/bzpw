@@ -1721,3 +1721,32 @@ main > .section.section--mint {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* BzpW: transparentes Honorar */
+.fee-list { margin: 1.2rem 0; }
+.fee-list > div { display:flex; justify-content:space-between; gap:1rem; padding:.85rem 0; border-bottom:1px solid var(--line); }
+.fee-list dd { margin:0; font-weight:750; white-space:nowrap; }
+.fee-note { font-size:.9rem; }
+
+/* Inhaltsgerechte Layouts: Karten folgen ihrer eigenen Inhaltshöhe. */
+main :is(.grid-2,.grid-3,.contact-grid,.review-quotes,.split) { align-items:start; }
+main :is(.grid-2,.grid-3,.contact-grid,.review-quotes,.split) > * { min-width:0; min-height:0; height:auto; align-self:start; }
+main :is(.card,.contact-option,.review-card) { min-height:0; height:auto; padding:clamp(20px,2.5vw,30px); }
+main :is(.card,.contact-option,.review-card,.process-item) > :last-child { margin-bottom:0; }
+main > .section { padding-block:clamp(30px,4.2vw,58px); }
+main > .page-hero { padding-block:clamp(32px,4.5vw,60px); }
+main > .hero { padding-block:clamp(36px,5vw,68px); }
+main .cta-band { grid-template-columns:minmax(0,1fr) auto; padding:clamp(24px,3vw,40px); }
+main .cta-band p:last-child { margin-bottom:0; }
+.process-list { display:grid; gap:0; max-width:900px; margin-top:1.2rem; }
+.process-item { display:grid; grid-template-columns:minmax(145px,.35fr) minmax(0,1fr); gap:12px 28px; padding:20px 0; border-top:1px solid var(--line); }
+.process-item h3,.process-item p { margin:0; }
+.link-list { display:grid; gap:12px; max-width:760px; }
+.link-list .card { display:block; padding:18px 22px; }
+.link-list .card h2 { font-size:1.25rem; margin-bottom:.35rem; }
+.link-list .card p { margin:0; }
+@media(max-width:650px){
+ main .cta-band,.process-item { grid-template-columns:minmax(0,1fr); }
+ .process-item { gap:6px; padding:16px 0; }
+ main .hero-grid { gap:24px; }
+}
