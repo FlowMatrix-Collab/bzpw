@@ -1879,3 +1879,9 @@ main .process-cards h3 { margin-bottom: .65rem; }
     height: auto;
   }
 }
+
+/* V14 – Über mich: ausgerichtete Textanfänge und kompakter Abschluss */
+@media (min-width: 721px) {
+  .about-page main .about-pair > div > h2 { min-height: 2lh; }
+  .about-page main > .section.section-cta { padding-block: 30px 32px; }
+}
