@@ -1802,3 +1802,25 @@ main .contact-combined .contact-panel { width: 100%; margin: 0; }
   main .about-pair, main .contact-combined, main .review-quotes { grid-template-columns: minmax(0,1fr); }
   main .philosophy { border-left: 0; padding-left: 22px; }
 }
+
+/* V7 – eigenständige Inhaltsbereiche und gut lesbare Fließtexte */
+main .editorial > :is(p, h2, h3) {
+  max-width: 76ch;
+}
+main .home-offer > div:first-child {
+  max-width: 76ch;
+}
+main .home-special .special-offer {
+  border-top: 0;
+  padding-top: 0;
+  max-width: 76ch;
+}
+main .home-special {
+  padding-block: clamp(24px, 3vw, 40px);
+}
+main .review-section .review-layout {
+  gap: 24px;
+}
+main .process-item p {
+  max-width: 76ch;
+}
