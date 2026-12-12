@@ -1768,7 +1768,7 @@ main .portrait-layout { grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr); 
 main .portrait-layout > * { align-self:center; }
 main .portrait-layout img { width:100%; max-width:360px; height:auto; }
 main > .section { padding-block:clamp(30px,3.5vw,48px); }
-main .motivation-section { background:var(--surface-green); }
+
 @media(max-width:900px){main .music-layout,main .portrait-layout {grid-template-columns:minmax(0,1fr);} }
 @media(max-width:480px){ .contact-methods a {align-items:flex-start; flex-direction:column; gap:3px;} }
 
@@ -1784,7 +1784,7 @@ main .review-heading { padding: 0; border: 0; background: transparent; }
 main .review-heading .review-score strong { font-size: 2.8rem; }
 main .review-heading p { margin: 8px 0 12px; }
 main .review-quotes { grid-template-columns: repeat(2,minmax(0,1fr)); }
-main .motivation-section { background: white; }
+
 main .philosophy { border-left: 3px solid var(--green-dark); padding-left: 24px; }
 main .about-pair, main .contact-combined { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(24px,4vw,48px); align-items: start; }
 main .contact-combined .contact-panel { width: 100%; margin: 0; }
