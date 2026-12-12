@@ -1885,3 +1885,13 @@ main .process-cards h3 { margin-bottom: .65rem; }
   .about-page main .about-pair > div > h2 { min-height: 2lh; }
   .about-page main > .section.section-cta { padding-block: 30px 32px; }
 }
+
+/* V16: Desktop navigation fills the available header width. */
+@media (min-width: 901px) {
+  .site-header .nav-menu {
+    justify-self: stretch;
+  }
+  .site-header .nav-list {
+    justify-content: space-evenly;
+  }
+}
